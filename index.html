@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Business | Contact</title>
+  <meta name="description" content="Contact Your Business on WhatsApp, email, and find our location." />
+
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: rgba(255,255,255,.06);
+      --stroke: rgba(255,255,255,.12);
+      --text: #eaf0ff;
+      --muted: rgba(234,240,255,.72);
+      --btn: rgba(255,255,255,.10);
+      --btnHover: rgba(255,255,255,.16);
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(99,102,241,.35), transparent 60%),
+                  radial-gradient(900px 500px at 10% 110%, rgba(34,197,94,.22), transparent 60%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 24px;
+    }
+    .wrap{
+      width: 100%;
+      max-width: 520px;
+    }
+    .card{
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      padding: 22px;
+      backdrop-filter: blur(10px);
+    }
+    .top{
+      display:flex;
+      align-items:center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .avatar{
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      border: 1px solid var(--stroke);
+      background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.06));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+    h1{
+      font-size: 20px;
+      margin: 0;
+      line-height: 1.2;
+    }
+    .subtitle{
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .buttons{
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    a.btn{
+      text-decoration:none;
+      color: var(--text);
+      background: var(--btn);
+      border: 1px solid var(--stroke);
+      padding: 14px 14px;
+      border-radius: 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+      transition: .15s ease;
+    }
+    a.btn:hover{ background: var(--btnHover); transform: translateY(-1px); }
+    .left{
+      display:flex;
+      align-items:center;
+      gap: 12px;
+      font-weight: 600;
+    }
+    .icon{
+      width: 36px; height: 36px;
+      border-radius: 12px;
+      border: 1px solid var(--stroke);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: rgba(255,255,255,.06);
+      font-size: 18px;
+    }
+    .hint{
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .footer{
+      margin-top: 16px;
+      text-align:center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .small-links{
+      margin-top: 10px;
+      display:flex;
+      gap: 10px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    .small-links a{
+      color: var(--muted);
+      text-decoration:none;
+      border-bottom: 1px dashed rgba(234,240,255,.35);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="top">
+        <!-- Optional: replace "YB" with your logo image -->
+        <div class="avatar">YB</div>
+        <div>
+          <h1>Your Business Name</h1>
+          <p class="subtitle">Fast • Reliable • Professional</p>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <!-- WhatsApp: replace phone + message -->
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/972501234567?text=Hi%20I%20came%20from%20Instagram%20and%20want%20more%20info">
+          <div class="left">
+            <div class="icon">💬</div>
+            <div>WhatsApp</div>
+          </div>
+          <div class="hint">Chat now →</div>
+        </a>
+
+        <!-- Email -->
+        <a class="btn"
+           href="mailto:info@yourbusiness.com?subject=Instagram%20Inquiry&body=Hi%2C%20I%20came%20from%20Instagram%20and%20I%20want%20to%20ask%20about...">
+          <div class="left">
+            <div class="icon">✉️</div>
+            <div>Email</div>
+          </div>
+          <div class="hint">Send →</div>
+        </a>
+
+        <!-- Location: replace address -->
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://maps.google.com/?q=Haifa%2C%20Israel">
+          <div class="left">
+            <div class="icon">📍</div>
+            <div>Location</div>
+          </div>
+          <div class="hint">Open map →</div>
+        </a>
+
+        <!-- Phone (optional) -->
+        <a class="btn" href="tel:+972501234567">
+          <div class="left">
+            <div class="icon">📞</div>
+            <div>Call</div>
+          </div>
+          <div class="hint">Dial →</div>
+        </a>
+
+        <!-- Website (optional) -->
+        <a class="btn" target="_blank" rel="noopener" href="https://example.com">
+          <div class="left">
+            <div class="icon">🌐</div>
+            <div>Website</div>
+          </div>
+          <div class="hint">Visit →</div>
+        </a>
+      </div>
+
+      <div class="footer">
+        Available 09:00–18:00 • Reply within 1–2 hours
+        <div class="small-links">
+          <a target="_blank" rel="noopener" href="https://instagram.com/">Instagram</a>
+          <a target="_blank" rel="noopener" href="https://facebook.com/">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
